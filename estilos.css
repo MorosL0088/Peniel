@@ -27,3 +27,10 @@ article{border:2px solid var(--celeste);border-radius:16px;padding:18px;text-ali
 .contacto h2::after{margin-inline:auto}
 footer{background:#fff;text-align:center;padding:24px 16px;margin-top:32px;border-top:5px solid var(--dorado)}
 footer img{width:170px}
+.ministerios li{padding:0;border:0;background:none}
+.ministerios a{flex:1;display:flex;flex-direction:column;gap:4px;padding:16px 8px;background:var(--crema);border-radius:16px;border-bottom:4px solid var(--dorado);color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.ministerios a:hover,.ministerios a:focus-visible{transform:translateY(-3px);box-shadow:0 6px 16px #23587126}
+.ministerios a::after{content:"Ver más →";margin-top:auto;font-size:.75rem;font-weight:600;color:var(--azul-oscuro)}
+.icono{font-size:3.5rem}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
